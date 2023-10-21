@@ -137,6 +137,7 @@ Music                   # Install Google Play Music
 NewsStand               # Install Google News
 PlayGames               # Install Google Play Games
 Talkback                # Install Android Accessibility Suite
+YTMusic                 # Install Youtube Music
 
 # Stock+
 AndroidAuto             # Install Android Auto (Android 5.0+)
