@@ -138,6 +138,7 @@ NewsStand               # Install Google News
 PlayGames               # Install Google Play Games
 Talkback                # Install Android Accessibility Suite
 YTMusic                 # Install Youtube Music
+Recorder                # Install Sound Recorder
 
 # Stock+
 AndroidAuto             # Install Android Auto (Android 5.0+)
